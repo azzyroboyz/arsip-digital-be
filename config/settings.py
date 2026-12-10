@@ -67,7 +67,7 @@ DATABASES = {
         "NAME": env("DB_NAME", "arsip_digital"),
         "USER": env("DB_USER", "dejitaruaakaibu"),
         "PASSWORD": env("DB_PASSWORD", "postgres"),
-        "HOST": env("DB_HOST", "localhost"),
+        "HOST": env("DB_HOST", "127.0.0.1"),
         "PORT": env("DB_PORT", "5432"),
         "CONN_MAX_AGE": 0,
         "OPTIONS": {"connect_timeout": 10},
